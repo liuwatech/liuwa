@@ -14,6 +14,27 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 43 · AI Building AI, and the Arithmetic of a Speed Limit</title>
+   <description>December opens with pump prices up though world fuel fell: VAT is back on fuel and the kwacha slipped. Then the day's biggest story taken apart: what it means for AI to help build the next AI, why that loop could compound, and how a compulsory wait between model generations turns a pile-up into a steady march.
+
+Chapters:
+0:00 Cold open
+0:35 Hello and what's coming
+0:59 The briefing
+6:32 The subject: AI Building AI, and the Arithmetic of a Speed Limit
+19:49 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep43
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261201_liuwa_pod_ep43.mp3" length="19913427" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep43</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 +0200</pubDate>
+   <itunes:duration>1244</itunes:duration>
+   <itunes:episode>43</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 42 · The Orchard Lock: what replaces RSA, explained from zero</title>
    <description>Spain changes government as Sánchez concedes and the right wins about 186 of 350 seats; OPEC+ defers its 2027 quotas to June; ground is broken on a Zambia–DRC power line. Then the lattice 'orchard' behind the padlock replacing RSA against quantum computers, explained from zero with a toy example on a thirteen-hour clock, and why nobody can yet prove it safe.
 
