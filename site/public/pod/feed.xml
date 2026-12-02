@@ -14,6 +14,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 44 · How Warren Buffett Was Paid to Borrow Money</title>
+   <description>Berkshire Hathaway announced that Warren Buffett has died at 96; we take apart the machine he built: compounding, the margin of safety, and the insurance float that paid Berkshire to hold other people's money, where it broke and why he told everyone else to buy the index. The briefing leads on Eisenkot's 48 of 61 seats, Jensen Huang before Congress and China's weapon in orbit; the working shows how a trillion-parameter model runs on a slice of itself.
+
+Chapters:
+00:00 Cold open
+00:39 Hello and what's coming
+01:00 The briefing
+08:56 The subject: How Warren Buffett Was Paid to Borrow Money
+20:34 The working: Mixture of experts: a trillion dials, a slice at a time
+24:33 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep44
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261202_liuwa_pod_ep44.mp3" length="24417765" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep44</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 +0200</pubDate>
+   <itunes:duration>1526</itunes:duration>
+   <itunes:episode>44</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 43 · AI Building AI, and the Arithmetic of a Speed Limit</title>
    <description>December opens with pump prices up though world fuel fell: VAT is back on fuel and the kwacha slipped. Then the day's biggest story taken apart: what it means for AI to help build the next AI, why that loop could compound, and how a compulsory wait between model generations turns a pile-up into a steady march.
 
