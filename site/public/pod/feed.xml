@@ -14,6 +14,27 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 48 · Elliptic curves: the hidden count that signs your money</title>
+   <description>Two AI labs say their unreleased models found weaknesses in the mathematics under some internet cryptography, days after Washington told organisations to flag every elliptic curve except P-384 and P-521. Lombe and Chanda take elliptic-curve cryptography apart from zero: points that add, hops quick forwards and hopeless backwards, 128 bits of security, the repeated-nonce leak, and what a bigger curve does not fix. Also: Israel's government deadline, tanker incidents off the UAE, the rebel advance toward Uvira.
+
+Chapters:
+00:00 Cold open
+00:32 Hello and what's coming
+00:47 The briefing
+03:50 The subject: Elliptic curves: the hidden count that signs your money
+14:06 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep48
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261206_liuwa_pod_ep48.mp3" length="14319883" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep48</guid>
+   <pubDate>Sun, 06 Dec 2026 06:00:00 +0200</pubDate>
+   <itunes:duration>895</itunes:duration>
+   <itunes:episode>48</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 47 · How a Warm Pacific Rations Kariba Before It Rains</title>
    <description>The Zambezi River Authority has already cut Kariba's 2027 water by about a third because of a warm patch of Pacific, so Lombe and Chanda take El Niño apart from zero: the wind-and-water loop, how it reaches Zambia's rains and the Kariba catchment, and why 1997 broke the rule. Also: Friday's chip sell-off after a report on OpenAI's revenue, Chrome's reported P-256 distrust date, bitcoin's fall, an F-16 lost over Hormuz. The working: how your browser decides to trust a padlock.
 
