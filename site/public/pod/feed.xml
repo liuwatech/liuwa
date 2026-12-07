@@ -6,13 +6,35 @@
   <atom:link href="https://liuwa.co.zm/pod/feed.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
   <copyright>© 2026 Liuwa Tech</copyright>
-  <description>Liuwa Pod takes the world apart every morning, from Lusaka. In about eighteen minutes: the biggest stories in the world overnight and what they mean for the price of power, fuel, food and money in Zambia; one mechanism taken apart properly; where AI, space, chips, software and cyber security are going; one page of knowledge explained from the ground up; one step of maths a day, building one idea across the week; and a word and a day from history. Lombe, Mwila, K.B. and Professor Mulenga are fictional hosts with synthetic voices; every figure is sourced in the show notes and independently checked. Nothing on Liuwa Pod is financial advice. Made by Liuwa Tech.</description>
+  <description>Liuwa Pod takes the world apart every morning, from Lusaka. In about fifteen minutes: the stories a well-informed person needs from the last day, then one subject explained from zero, properly, and on most days a piece of maths or technology worked through by ear. Lombe and Chanda are fictional hosts with synthetic voices; every figure is sourced in the show notes and independently checked. Nothing on Liuwa Pod is financial advice. Made by Liuwa Tech.</description>
   <itunes:author>Liuwa Tech</itunes:author>
   <itunes:owner><itunes:name>Liuwa Tech</itunes:name><itunes:email>liuwatech@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://liuwa.co.zm/pod/cover.jpg"/>
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+   <title>Ep 49 · The Wrong Key: Why Bundibugyo Ebola Has No Vaccine</title>
+   <description>Eastern Congo's Bundibugyo Ebola outbreak, the largest in the country's history, meets a shelf of vaccines and antibody drugs all built against the Zaire species. Lombe and Chanda explain why from zero, what the Bunia trial tests, and why so rare a strain never paid for its own vaccine; the briefing covers Eisenkot's announced Israeli government and the Transnet port cyberattack, and the working takes apart the software that runs a container yard.
+
+Chapters:
+00:00 Cold open
+00:32 Hello and what's coming
+00:49 The briefing
+04:01 The subject: Bundibugyo Ebola, the strain without a vaccine
+10:34 The working: the software that runs a container port
+14:18 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep49
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261207_liuwa_pod_ep49.mp3" length="14774200" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep49</guid>
+   <pubDate>Mon, 07 Dec 2026 06:00:00 +0200</pubDate>
+   <itunes:duration>923</itunes:duration>
+   <itunes:episode>49</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>Ep 48 · Elliptic curves: the hidden count that signs your money</title>
    <description>Two AI labs say their unreleased models found weaknesses in the mathematics under some internet cryptography, days after Washington told organisations to flag every elliptic curve except P-384 and P-521. Lombe and Chanda take elliptic-curve cryptography apart from zero: points that add, hops quick forwards and hopeless backwards, 128 bits of security, the repeated-nonce leak, and what a bigger curve does not fix. Also: Israel's government deadline, tanker incidents off the UAE, the rebel advance toward Uvira.
