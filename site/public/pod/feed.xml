@@ -14,6 +14,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 54 · The First Month Above Two Degrees, and What It Isn't</title>
+   <description>November 2026 ran about 2.05°C above the 1850-1900 average on Copernicus's preliminary figure, the first month on that record past two degrees. Lombe and Chanda take apart what the number measures, why one month is not the Paris line, and how much El Niño explains. Also: Moscow and Kyiv confirm two holiday truces, Brent falls 6%, a study counts HIV deaths in Zambia after the US aid freeze, and how an open API door leaked a passport database.
+
+Chapters:
+00:00 Cold open
+00:34 Hello and what's coming
+00:47 The briefing
+04:24 The subject: The first month above two degrees, and what it isn't
+11:10 The working: How an open door in an API leaks a passport database
+15:17 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep54
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261212_liuwa_pod_ep54.mp3" length="15735508" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep54</guid>
+   <pubDate>Sat, 12 Dec 2026 04:57:35 +0200</pubDate>
+   <itunes:duration>983</itunes:duration>
+   <itunes:episode>54</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 53 · How Fifty Eight Votes Made Israel's Prime Minister</title>
    <description>Gadi Eisenkot became Israel's prime minister on 58 votes in a chamber of 120. Why getting in takes only more hands for than against while removal needs 61 behind a named successor, and where the coalition may crack. Plus Ebola and a Congo truce request, the US-China truce, Zambia's solar shortlist, the first 2°C month, and how a diffusion model writes text all at once.
 
@@ -29,7 +51,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep53
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261211_liuwa_pod_ep53.mp3" length="14384662" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep53</guid>
-   <pubDate>Fri, 11 Dec 2026 04:56:21 +0200</pubDate>
+   <pubDate>Fri, 11 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>899</itunes:duration>
    <itunes:episode>53</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
