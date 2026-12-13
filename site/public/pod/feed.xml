@@ -14,6 +14,27 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 55 · Adding two numbers, and a machine's claim to abc</title>
+   <description>OpenAI posted twelve machine-written manuscripts claiming the abc conjecture, an Extended Riemann Hypothesis and more. Chanda takes abc apart from one plus eight is nine: the radical, the quality of a sum, why it would tame Fermat's equation, and what the Lean files must show before a claim becomes a theorem. Also: the US stopgap signed to 19 March, the HashiCorp Terraform breach, Belgium's government falls, and Congo's Ebola outbreak passes 13,000 cases.
+
+Chapters:
+00:00 Cold open
+00:28 Hello and what's coming
+00:45 The briefing
+03:15 The subject: Adding two numbers, and a machine's claim to abc
+13:37 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep55
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261213_liuwa_pod_ep55.mp3" length="14118420" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep55</guid>
+   <pubDate>Sun, 13 Dec 2026 05:00:00 +0200</pubDate>
+   <itunes:duration>882</itunes:duration>
+   <itunes:episode>55</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 54 · The First Month Above Two Degrees, and What It Isn't</title>
    <description>November 2026 ran about 2.05°C above the 1850-1900 average on Copernicus's preliminary figure, the first month on that record past two degrees. Lombe and Chanda take apart what the number measures, why one month is not the Paris line, and how much El Niño explains. Also: Moscow and Kyiv confirm two holiday truces, Brent falls 6%, a study counts HIV deaths in Zambia after the US aid freeze, and how an open API door leaked a passport database.
 
@@ -29,7 +50,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep54
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261212_liuwa_pod_ep54.mp3" length="15735508" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep54</guid>
-   <pubDate>Sat, 12 Dec 2026 04:57:35 +0200</pubDate>
+   <pubDate>Sat, 12 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>983</itunes:duration>
    <itunes:episode>54</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
