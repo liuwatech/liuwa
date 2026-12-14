@@ -14,6 +14,27 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 56 · One Bad Change, More Than Thirty Regions Down</title>
+   <description>Azure Storage began failing on Sunday evening and spread to more than thirty regions, taking virtual machines, databases, key vaults and backups with it; Microsoft suspects a recent change of its own and found no sign of an attack. Lombe and Chanda take apart why regions guard against fire and flood but not against one bad change: the shared storage floor, the identical host agent on every server, how staged rollouts work and how sleeping bugs, fast lanes and broken tools get past them, and why the copy in another region is no rescue. Also: a correction on Brent's 11 December fall, Lombe's Transnet call goes against him, Trump's Iran veto threat, and the G20 opens in Miami without South Africa.
+
+Chapters:
+00:00 Cold open
+00:27 Hello and what's coming
+00:41 The briefing
+03:27 The subject: One Bad Change, More Than Thirty Regions Down
+13:24 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep56
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261214_liuwa_pod_ep56.mp3" length="13612686" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep56</guid>
+   <pubDate>Mon, 14 Dec 2026 04:59:34 +0200</pubDate>
+   <itunes:duration>850</itunes:duration>
+   <itunes:episode>56</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 55 · Adding two numbers, and a machine's claim to abc</title>
    <description>OpenAI posted twelve machine-written manuscripts claiming the abc conjecture, an Extended Riemann Hypothesis and more. Chanda takes abc apart from one plus eight is nine: the radical, the quality of a sum, why it would tame Fermat's equation, and what the Lean files must show before a claim becomes a theorem. Also: the US stopgap signed to 19 March, the HashiCorp Terraform breach, Belgium's government falls, and Congo's Ebola outbreak passes 13,000 cases.
 
