@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 57 · The loan that shrank while nobody touched it</title>
+   <description>On Monday the IMF's board approved a new three-year loan to Zambia, about $1.43 billion, the same loan staff agreed in October at about $1.47 billion: only the dollar moved. Lombe and Chanda take the Extended Credit Facility apart: stages and reviews, SDRs, the concessional terms and the conditions. Then how a security patch becomes an attacker's map, and Sepiso visits with a new song, Half Past Kapiri.
+
+Chapters:
+00:00 Cold open
+00:23 Hello and what's coming
+00:41 The briefing
+04:10 The subject: The loan that shrank while nobody touched it
+10:21 The working: How a patch becomes an attacker's map
+14:19 The visit: Sepiso, "Half Past Kapiri"
+19:16 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep57
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261215_liuwa_pod_ep57.mp3" length="19336218" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep57</guid>
+   <pubDate>Tue, 15 Dec 2026 05:00:00 +0200</pubDate>
+   <itunes:duration>1208</itunes:duration>
+   <itunes:episode>57</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 56 · One Bad Change, More Than Thirty Regions Down</title>
    <description>Azure Storage began failing on Sunday evening and spread to more than thirty regions, taking virtual machines, databases, key vaults and backups with it; Microsoft suspects a recent change of its own and found no sign of an attack. Lombe and Chanda take apart why regions guard against fire and flood but not against one bad change: the shared storage floor, the identical host agent on every server, how staged rollouts work and how sleeping bugs, fast lanes and broken tools get past them, and why the copy in another region is no rescue. Also: a correction on Brent's 11 December fall, Lombe's Transnet call goes against him, Trump's Iran veto threat, and the G20 opens in Miami without South Africa.
 
@@ -28,7 +51,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep56
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261214_liuwa_pod_ep56.mp3" length="13612686" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep56</guid>
-   <pubDate>Mon, 14 Dec 2026 04:59:34 +0200</pubDate>
+   <pubDate>Mon, 14 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>850</itunes:duration>
    <itunes:episode>56</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
