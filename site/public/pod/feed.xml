@@ -14,6 +14,27 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 62 · The bakery that stopped sharing its recipes</title>
+   <description>One AI lab has told the public version of its next model to stop helping customers with the research that builds better AI, while its own internal models carry on. Lombe and Chanda take apart what AI helping to build AI means: chips against recipes, why better recipes compound, what slows the loop, and how to tell a firebreak from a moat. In the briefing: constitutional bail for Mundubile and Zulu, OpenAI's claimed proof of half of Birch and Swinnerton-Dyer, and the widening Red Sea front.
+
+Chapters:
+00:00 Cold open
+00:29 Hello and what's coming
+00:46 The briefing
+04:25 The subject: The bakery that stopped sharing its recipes
+15:15 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep62
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261220_liuwa_pod_ep62.mp3" length="15781056" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep62</guid>
+   <pubDate>Sun, 20 Dec 2026 05:00:00 +0200</pubDate>
+   <itunes:duration>986</itunes:duration>
+   <itunes:episode>62</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 61 · The kwacha's long round trip back to January</title>
    <description>The kwacha ended Friday at about K22 to the dollar on the Bank of Zambia's rate, back within about one per cent of where 2026 began after a climb to about K18 in June. Lombe and Chanda take apart the two queues at the dollar stall, what lengthened each this year (copper and bond money, then fuel, FRA maize spending, rate cuts and expectations) and how the slide reaches the pump at the January fuel review; the working shows how a 95-billion-parameter AI model fits on one graphics card.
 
@@ -1460,33 +1481,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Thu, 22 Oct 2026 13:00:00 +0200</pubDate>
    <itunes:duration>790</itunes:duration>
    <itunes:episode>3</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 2 · Swap maize, not soldiers, and the shortcut that slows everyone down</title>
-   <description>President Hichilema wants the region swapping maize instead of soldiers as COMESA meets in Harare, and we ask what happens in a bad rain year, given Zambia's own 2024 export ban. Plus oil near a five-month high, South Africa's growth downgrade and an inflation watch; Kwacha Sense explains what the inflation number measures; Tesla's results and its robot promises, with an unexpected visit from Mr Phiri; and Professor Mumba shows how a free shortcut can make every driver slower.
-
-Chapters:
-00:00 Cold open
-00:28 Hello and rundown
-00:54 Weather and the kwacha jar
-01:57 Top story: swap maize, not soldiers
-03:53 News round
-04:55 Kwacha Sense
-06:13 Frontier
-08:07 Word of the Day
-09:03 On This Day and Did You Know
-09:42 Maths Corner
-12:00 Sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep2
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261022_liuwa_pod_ep2.mp3" length="12004034" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep2</guid>
-   <pubDate>Thu, 22 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>750</itunes:duration>
-   <itunes:episode>2</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
