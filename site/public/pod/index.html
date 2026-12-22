@@ -9,30 +9,32 @@
   <meta property="og:description" content="The world, taken apart, every morning. A daily podcast made in Lusaka by Liuwa Tech." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://liuwa.co.zm/pod/" />
-  <meta property="og:image" content="https://liuwa.co.zm/pod/cover-dawn.jpg" />
+  <meta property="og:image" content="https://liuwa.co.zm/pod/cover-watermark.jpg" />
   <link rel="alternate" type="application/rss+xml" title="Liuwa Pod" href="https://liuwa.co.zm/pod/feed.xml" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root { --green: #007550; --green-dark: #005f40; --mint: #6ee7b7; --ink: #111827; --muted: #6b7280; --line: #e5e7eb; }
     * { box-sizing: border-box; }
     body { margin: 0; background: #f9fafb; color: var(--ink); font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
-    header { background: linear-gradient(135deg, #002e20, var(--green)); color: #fff; padding: 24px 16px 56px; }
+    header { position: relative; overflow: hidden; background: #013325 url(/pod/hero.jpg) center bottom / cover; color: #fff; padding: 24px 16px 124px; }
+    header .wrap { position: relative; }
+    .beast { position: absolute; right: -40px; top: -8px; height: 410px; opacity: .24; }
     .wrap { max-width: 760px; margin: 0 auto; }
     .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; }
     .brand img { width: 36px; height: 36px; }
-    .show { display: flex; gap: 28px; align-items: center; margin-top: 40px; flex-wrap: wrap; }
-    .cover { width: 200px; height: 200px; border-radius: 16px; box-shadow: 0 16px 40px rgba(0,0,0,0.35); flex: none; }
-    h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 8px; letter-spacing: -0.02em; }
-    .tagline { margin: 0 0 20px; color: rgba(255,255,255,0.85); font-size: 1.1rem; }
+    .show { position: relative; margin-top: 56px; }
+    h1 { font: 800 clamp(4.6rem, 17vw, 8rem)/.95 'Barlow Condensed', 'Inter', sans-serif; margin: 0 0 10px; letter-spacing: .02em; text-transform: uppercase; }
+    h1 span { color: #8ff0c2; }
+    .tagline { margin: 0 0 20px; color: #e2fbee; font-size: 1.25rem; font-weight: 600; }
     .subscribe { display: flex; gap: 10px; flex-wrap: wrap; }
     .btn { display: inline-block; padding: 10px 18px; border-radius: 999px; font-weight: 600; text-decoration: none; background: #fff; color: var(--green-dark); }
     .btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.6); }
     .btn[hidden] { display: none; }
     main { padding: 0 16px; }
-    .about { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; margin: -32px 0 32px; line-height: 1.6; color: #374151; }
+    .about { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; margin: 28px 0 32px; line-height: 1.6; color: #374151; }
     h2 { font-size: 1.25rem; margin: 32px 0 12px; }
     .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; margin-bottom: 12px; scroll-margin-top: 16px; }
     .card.latest { border-color: rgba(0,117,80,0.5); }
@@ -44,19 +46,21 @@
     .empty { color: var(--muted); }
     footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 32px 16px 48px; line-height: 1.6; }
     footer a { color: var(--green); }
+    @media (max-width: 640px) { .beast { right: -8px; top: 40px; height: 330px; } .show { margin-top: 48px; } .tagline { font-size: 1.05rem; } .btn { padding: 10px 15px; font-size: .95rem; } }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
+      <img class="beast" src="/pod/wildebeest.png" alt="" />
       <a class="brand" href="/"><img src="/liuwa-wildebeest-hifi.svg" alt="" />Liuwa Technologies</a>
       <div class="show">
-        <img class="cover" src="/pod/cover-dawn.jpg" alt="Liuwa Pod cover art" width="200" height="200" />
         <div>
-          <h1>Liuwa Pod</h1>
+          <h1>Liuwa <span>Pod</span></h1>
           <p class="tagline">The world, taken apart, every morning.</p>
           <div class="subscribe">
             <a id="spotify" class="btn" hidden>Listen on Spotify</a>
+            <a class="btn" href="https://podcasts.apple.com/podcast/id6825709895">Listen on Apple Podcasts</a>
             <a class="btn ghost" href="/pod/feed.xml">RSS feed</a>
           </div>
         </div>
@@ -64,7 +68,7 @@
     </div>
   </header>
   <main class="wrap">
-    <p class="about">Liuwa Pod takes the world apart every morning, from Lusaka. In about eighteen minutes: the biggest stories in the world overnight and what they mean for the price of power, fuel, food and money in Zambia; one mechanism taken apart properly; where AI, space, chips, software and cyber security are going; one page of knowledge explained from the ground up; one step of maths a day, building one idea across the week; and a word and a day from history. Lombe, Mwila, K.B. and Professor Mulenga are fictional hosts with synthetic voices; every figure is sourced in the show notes and independently checked. Nothing on Liuwa Pod is financial advice.</p>
+    <p class="about">Liuwa Pod takes the world apart every morning, from Lusaka. In about twenty minutes: the stories a well-informed person needs from the last day, then one subject explained from zero, properly, and on most days a piece of maths or technology worked through by ear. Lombe and Chanda are fictional hosts with synthetic voices; every figure is sourced in the show notes and independently checked. Nothing on Liuwa Pod is financial advice.</p>
     <h2>Episodes</h2>
     <div id="episodes"><p class="empty">Loading episodes…</p></div>
   </main>
