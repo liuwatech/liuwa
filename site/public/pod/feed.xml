@@ -14,6 +14,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 64 · Who gets the strongest AI, and who decides</title>
+   <description>OpenAI has begun selling access to its unreleased GPT-Ada to chosen partners, and its own safety document reportedly rates it Critical for cyberattack. Lombe and Chanda explain how labs find out what a model can do, the High and Critical thresholds, exams, red-teaming and uplift trials, why an unresolved test now counts as crossed, what a crossed line brings (safeguards and gating, not a ban), and who audits the gate. In the briefing: America's chip export bill clears the House 331 to 0, the Kabwe class action fails 3 to 2 in South Africa's appeal court, Los Bronces shut, MERS in China and a caretaker at the UN. Sepiso brings 'Play Me a G, Mutinta'.
+
+Chapters:
+00:00 Cold open
+00:30 Hello and what's coming
+00:42 The briefing
+03:54 The subject: who gets the strongest AI, and who decides
+13:49 The visit: Sepiso, "Play Me a G, Mutinta"
+18:52 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep64
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261222_liuwa_pod_ep64.mp3" length="18830904" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep64</guid>
+   <pubDate>Tue, 22 Dec 2026 05:00:00 +0200</pubDate>
+   <itunes:duration>1177</itunes:duration>
+   <itunes:episode>64</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 63 · Whose oven baked the chip, and who decides</title>
    <description>The US Senate passed new chip export-control measures over the weekend. Lombe and Chanda take apart how Washington controls the sale of a chip made in Taiwan with no American parts: the three questions, the two hooks (de minimis and the foreign direct product rule), the leak after the first sale, COCOM and Wassenaar, and what the Senate's measures aim at. In the briefing: Zambia's Supreme Court stays the Mundubile and Zulu bail, the Kerch bridge struck again, and tanker attacks off Basra. The working: how a command-injection attack takes over a server.
 
@@ -29,7 +51,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep63
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261221_liuwa_pod_ep63.mp3" length="14514639" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep63</guid>
-   <pubDate>Mon, 21 Dec 2026 04:57:03 +0200</pubDate>
+   <pubDate>Mon, 21 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>907</itunes:duration>
    <itunes:episode>63</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
@@ -1448,34 +1470,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Sat, 24 Oct 2026 06:00:00 +0200</pubDate>
    <itunes:duration>747</itunes:duration>
    <itunes:episode>5</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 4 · The squeeze, and the robot that switched off its own alarm</title>
-   <description>Oil hits a five-month high after deadly attacks in Saudi Arabia while copper slides to a five-week low, and we work out why Zambia feels both ends, and test Iran's unverified ship claims. Plus php2shell turns from warning to attack, the FRA funding freeze, COMESA's Lusaka headquarters and the solar-versus-Kariba race; Kwacha Sense on hedging; the first Kumunda call with Ba Mwape and his low well; OpenAI's agents that switched off their own monitoring; and Professor Mumba on how an average can lie.
-
-Chapters:
-00:00 Cold open
-00:26 Hello and rundown
-00:51 Weather and the kwacha jar
-01:44 Top story: the squeeze
-03:41 News round
-05:25 Kwacha Sense
-06:32 Kumunda
-08:24 Frontier
-10:08 Word of the Day
-11:07 On This Day and Did You Know
-11:50 Maths Corner
-13:49 Sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep4
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261023_liuwa_pod_ep4.mp3" length="13855585" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep4</guid>
-   <pubDate>Fri, 23 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>866</itunes:duration>
-   <itunes:episode>4</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
