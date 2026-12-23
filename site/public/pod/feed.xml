@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 65 · The rocket came home. Can it fly again?</title>
+   <description>SpaceX's Starship Flight 16 saw a tower catch both its booster (Mon 21 Dec) and its ship (Tue 22 Dec) for the first time. Lombe and Chanda explain why a rocket bound for orbit is about 93 per cent propellant, why the bill is the hardware not the fuel, why the ship is far harder to bring home than the booster, and why the Space Shuttle says the real test is the days between a catch and the next launch. The working: how a chain of infections dies out, from China's unexplained MERS cases. In the briefing: Parliament adopts a motion urging constitutional change on presidential term limits, Ukraine's first holiday truce, Trump and Eisenkot on Iran, and the chip export bill awaiting a signature.
+
+Chapters:
+00:00 Cold open
+00:26 Hello and what's coming
+00:40 The briefing
+03:59 The subject: The rocket came home. Can it fly again?
+09:50 The working: How a chain of infections dies out
+13:41 Before you go: The oldest woodwork on Earth is Zambian
+15:00 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep65
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261223_liuwa_pod_ep65.mp3" length="15387335" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep65</guid>
+   <pubDate>Wed, 23 Dec 2026 04:59:20 +0200</pubDate>
+   <itunes:duration>961</itunes:duration>
+   <itunes:episode>65</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 64 · Who gets the strongest AI, and who decides</title>
    <description>OpenAI has begun selling access to its unreleased GPT-Ada to chosen partners, and its own safety document reportedly rates it Critical for cyberattack. Lombe and Chanda explain how labs find out what a model can do, the High and Critical thresholds, exams, red-teaming and uplift trials, why an unresolved test now counts as crossed, what a crossed line brings (safeguards and gating, not a ban), and who audits the gate. In the briefing: America's chip export bill clears the House 331 to 0, the Kabwe class action fails 3 to 2 in South Africa's appeal court, Los Bronces shut, MERS in China and a caretaker at the UN. Sepiso brings 'Play Me a G, Mutinta'.
 
@@ -922,7 +945,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep25
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261113_liuwa_pod_ep25.mp3" length="20965027" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261113_liuwa_pod_ep25.mp3" length="20965027" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep25</guid>
    <pubDate>Fri, 13 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1310</itunes:duration>
@@ -1443,33 +1466,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Sun, 25 Oct 2026 06:00:00 +0200</pubDate>
    <itunes:duration>788</itunes:duration>
    <itunes:episode>6</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 5 · The week oil wouldn't stop, and the doubling that ate the clock</title>
-   <description>A Week in 10 special on Independence Day. Oil has its third straight weekly gain and its highest close since April, so we separate what is confirmed in the Gulf from what is only claimed and look at what it means for the fuel review due around 31 Oct. We also check where php2shell, Kariba and the FRA stand, clarify two unconfirmed figures, explain why central banks move interest rates and ask whether the market is doubting AI. Professor Mumba brings the word asunder, an Olympic twist from 1964, and a sum in which the last doubling beats all the earlier ones.
-
-Chapters:
-00:00 Cold open
-00:27 Hello and rundown
-00:56 Weather and the week's move
-02:00 Top story: oil's long week
-03:34 The Week in 10
-05:12 Kwacha Sense
-06:35 Frontier
-08:11 Word of the Day
-09:04 On This Day and Did You Know
-09:49 Maths Corner
-11:50 Sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep5
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261024_liuwa_pod_ep5.mp3" length="11946770" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep5</guid>
-   <pubDate>Sat, 24 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>747</itunes:duration>
-   <itunes:episode>5</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
