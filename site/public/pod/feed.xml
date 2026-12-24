@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 66 · A clock, a broker, and no line: why ceasefires hold</title>
+   <description>The first of three 48-hour Christmas truces between Russia and Ukraine began on Wednesday night with a broker and a clock and nothing else announced. Lombe and Chanda explain why some ceasefires hold for decades and others break within hours: a written record of positions (Cyprus), a gap between armies (Korea's 4 km DMZ), monitors with a list and access (what Minsk II lacked), and a price for cheating built in as instalments; with Fortna's evidence and its limits. The working: how one AI polices another, from METR's reported audit of Anthropic's agents. In the briefing: a correction (the truce is 48 hours, not three days), the US-China trade truce extended to July 2027, Kenya Ebola-free, Chile shuts Los Bronces, SpaceX on Starlink in Ukraine.
+
+Chapters:
+00:00 Cold open
+00:29 Hello and what's coming
+00:46 The briefing
+04:09 The subject: A clock, a broker, and no line: why ceasefires hold
+10:37 The working: How one AI polices another
+14:30 Before you go: Why Earth never rises on the Moon
+15:44 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep66
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261224_liuwa_pod_ep66.mp3" length="16043125" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep66</guid>
+   <pubDate>Thu, 24 Dec 2026 04:57:58 +0200</pubDate>
+   <itunes:duration>1002</itunes:duration>
+   <itunes:episode>66</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 65 · The rocket came home. Can it fly again?</title>
    <description>SpaceX's Starship Flight 16 saw a tower catch both its booster (Mon 21 Dec) and its ship (Tue 22 Dec) for the first time. Lombe and Chanda explain why a rocket bound for orbit is about 93 per cent propellant, why the bill is the hardware not the fuel, why the ship is far harder to bring home than the booster, and why the Space Shuttle says the real test is the days between a catch and the next launch. The working: how a chain of infections dies out, from China's unexplained MERS cases. In the briefing: Parliament adopts a motion urging constitutional change on presidential term limits, Ukraine's first holiday truce, Trump and Eisenkot on Iran, and the chip export bill awaiting a signature.
 
@@ -30,7 +53,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep65
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261223_liuwa_pod_ep65.mp3" length="15387335" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep65</guid>
-   <pubDate>Wed, 23 Dec 2026 04:59:20 +0200</pubDate>
+   <pubDate>Wed, 23 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>961</itunes:duration>
    <itunes:episode>65</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
@@ -918,7 +941,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep26
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261114_liuwa_pod_ep26.mp3" length="13602675" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261114_liuwa_pod_ep26.mp3" length="13602675" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep26</guid>
    <pubDate>Sat, 14 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>850</itunes:duration>
@@ -1439,33 +1462,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Mon, 26 Oct 2026 06:00:00 +0200</pubDate>
    <itunes:duration>801</itunes:duration>
    <itunes:episode>7</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 6 · Budget week, and the hotel that's never full</title>
-   <description>The Week Ahead. Parliament has an extra K19.9bn budget for 2026, mostly to pay farmers who sold maize to the FRA, and the 2027 budget is reported for Friday: how the maize bill grew, who wins and who pays, and why government borrowing can make a shop loan dearer. We correct what we said about the FRA's buying season, run through the week's diary (the US Fed, First Quantum, inflation, fuel prices) and look at hackers who used AI agents against Microsoft 365. Professor Mumba brings puissant, the Charge of the Light Brigade, 20 quadrillion ants and Hilbert's Hotel.
-
-Chapters:
-00:00 Cold open
-00:31 Hello and the week ahead
-01:02 Correction, weather and Ngwee's week
-02:10 Top story: budget week
-03:55 The week's diary
-05:21 Kwacha Sense
-06:34 Frontier
-08:40 Word of the Day
-09:37 On This Day and Did You Know
-10:21 Maths Corner
-12:36 Sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep6
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261025_liuwa_pod_ep6.mp3" length="12604619" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep6</guid>
-   <pubDate>Sun, 25 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>788</itunes:duration>
-   <itunes:episode>6</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
