@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 67 · Why China Holds the Rare Earths: The Sorting Line</title>
+   <description>The US-China trade truce now runs to 10 July 2027, but the chip bill Trump says he will sign sits outside it, and Beijing is reported to be weighing rare-earth curbs in answer. Lombe and Chanda explain why seventeen near-identical metals (inner 4f electrons, the lanthanide contraction) take hundreds of solvent-extraction stages to sort, why they make the strongest magnets, and how China came to sort about nine in ten of them after Mountain Pass faded; with Japan's response to 2010 and a disagreement over how long the lever lasts. The working: how the space station sheds heat by radiation, in the week one of its two ammonia loops failed. In the briefing: Zambia's 2027 budget passed with a K19.8bn Eurobond repayment, Los Bronces and Congo's copper exports, Ebola past 13,000 cases, and a Dutch ban on Meta's smart glasses.
+
+Chapters:
+00:00 Cold open
+00:25 Hello and what's coming
+00:41 The briefing
+04:05 The subject: Why China Holds the Rare Earths: The Sorting Line
+10:14 The working: How the space station gets rid of its heat
+14:03 Before you go: Was Newton really born on Christmas Day?
+15:21 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep67
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261225_liuwa_pod_ep67.mp3" length="15704994" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep67</guid>
+   <pubDate>Fri, 25 Dec 2026 04:57:39 +0200</pubDate>
+   <itunes:duration>981</itunes:duration>
+   <itunes:episode>67</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 66 · A clock, a broker, and no line: why ceasefires hold</title>
    <description>The first of three 48-hour Christmas truces between Russia and Ukraine began on Wednesday night with a broker and a clock and nothing else announced. Lombe and Chanda explain why some ceasefires hold for decades and others break within hours: a written record of positions (Cyprus), a gap between armies (Korea's 4 km DMZ), monitors with a list and access (what Minsk II lacked), and a price for cheating built in as instalments; with Fortna's evidence and its limits. The working: how one AI polices another, from METR's reported audit of Anthropic's agents. In the briefing: a correction (the truce is 48 hours, not three days), the US-China trade truce extended to July 2027, Kenya Ebola-free, Chile shuts Los Bronces, SpaceX on Starlink in Ukraine.
 
@@ -30,7 +53,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep66
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261224_liuwa_pod_ep66.mp3" length="16043125" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep66</guid>
-   <pubDate>Thu, 24 Dec 2026 04:57:58 +0200</pubDate>
+   <pubDate>Thu, 24 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>1002</itunes:duration>
    <itunes:episode>66</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
@@ -916,7 +939,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep27
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261115_liuwa_pod_ep27.mp3" length="11887777" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261115_liuwa_pod_ep27.mp3" length="11887777" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep27</guid>
    <pubDate>Sun, 15 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>743</itunes:duration>
@@ -1435,33 +1458,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Tue, 27 Oct 2026 06:00:00 +0200</pubDate>
    <itunes:duration>801</itunes:duration>
    <itunes:episode>8</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 7 · Fuel week, and the average that lies</title>
-   <description>Brent ended Friday at its highest close since April, the Houthis claimed more strikes on Saudi targets, and the ERB sets November pump prices at month end: what it weighs and what would change our minds. The rains split the country, Lula wins a fourth term in Brazil, Kwacha Sense asks what the IMF actually does, and php2shell has its first reported real victim, with plain advice for anyone running a website. Professor Mumba brings emissary, the last natural smallpox case, Cleopatra and the Moon landing, and the average that lies.
-
-Chapters:
-00:00 Cold open
-00:28 Hello and the rundown
-00:56 Weather and the kwacha jar
-01:49 Top story: fuel week
-03:48 News round
-05:17 Kwacha Sense
-06:33 Frontier
-08:50 Word of the Day
-09:40 On This Day and Did You Know
-10:22 Maths Corner
-12:46 Sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep7
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261026_liuwa_pod_ep7.mp3" length="12820278" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep7</guid>
-   <pubDate>Mon, 26 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>801</itunes:duration>
-   <itunes:episode>7</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
