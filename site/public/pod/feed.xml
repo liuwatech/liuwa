@@ -14,6 +14,28 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 69 · The Lock That Opens to One Secret Key</title>
+   <description>On Christmas Eve Debian pulled a backdoor out of anacron, a small housekeeping program that runs with administrator power, after about a year in its trial versions and in Ubuntu 26.10. Lombe and Chanda take apart how hostile code gets into open source by the front door: a fingerprint-locked trapdoor only the planter can open, and why signatures and rebuilds cannot catch it. In the briefing: chatbots drop safe medical advice when the patient argues (Science study); Sudan accuses Ethiopia of a declaration of war through the RSF; Congo's Ebola deaths pass 7,000; the FRA sold only 13,000 of 100,000 tonnes of maize.
+
+Chapters:
+00:00 Cold open
+00:28 Hello and what's coming
+00:45 The briefing
+03:34 The subject: The Lock That Opens to One Secret Key
+12:37 Before you go: Why a stirred mug sings upward
+13:55 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep69
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261227_liuwa_pod_ep69.mp3" length="14570223" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep69</guid>
+   <pubDate>Sun, 27 Dec 2026 04:56:08 +0200</pubDate>
+   <itunes:duration>910</itunes:duration>
+   <itunes:episode>69</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 68 · The bet under computer science, and the claim it broke</title>
    <description>For twenty seven years computer science built on the exponential time hypothesis: that the hardest switch puzzles (3-SAT) keep doubling in cost however clever we get. Two AI labs claimed in October to have broken it; the hypothesis's originators and Ryan Williams are now running an independent review, and it remains claimed. In the briefing: missiles hit Kyiv an hour after the first Christmas pause ended and Moscow refused an extension; Finland says the object it shot down was highly likely a Russian cruise missile; Trinidad and Tobago is pulling diplomats from Havana; a backdoor found in Linux's anacron.
 
@@ -909,7 +931,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep29
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261117_liuwa_pod_ep29.mp3" length="21006428" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261117_liuwa_pod_ep29.mp3" length="21006428" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep29</guid>
    <pubDate>Tue, 17 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1313</itunes:duration>
@@ -1423,36 +1445,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Thu, 29 Oct 2026 06:00:00 +0200</pubDate>
    <itunes:duration>975</itunes:duration>
    <itunes:episode>10</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 9 · A week for additional measures and who really lends to Zambia</title>
-   <description>The new team's first morning: the 2027 budget slips to 6 November for unnamed 'additional measures'; the deep dive follows the borrowing (K44.9bn, mostly domestic) to a Kabwata shopkeeper's loan; 30 ministries approved; kwacha above K20 ahead of the ERB; farmers owed K14.6bn; copper near a record; Anthropic's S-1 disclosures; PHP2Shell on CISA's list; the Scout on dry-season wildlife and Kasanka's bats.
-
-Chapters:
-0:00 Cold open
-0:24 Hello and what's coming up
-1:20 The sky and the board
-2:23 The lead
-3:37 The deep dive: the budget and the cost of borrowing
-6:24 The news round
-7:42 The region and the world
-8:56 Copper
-9:39 Frontier
-11:49 The Scout: a call from the parks, and the bats of Kasanka
-14:51 Money minute
-16:08 Numbers desk
-18:14 Quick round: a word, a date and a fact
-19:20 Watching list and sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep9
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261028_liuwa_pod_ep9.mp3" length="19306142" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep9</guid>
-   <pubDate>Wed, 28 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>1206</itunes:duration>
-   <itunes:episode>9</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
