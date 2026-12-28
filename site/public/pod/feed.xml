@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 70 · How You Stop Ebola When There Is No Vaccine</title>
+   <description>Congo's Bundibugyo Ebola outbreak has passed 14,000 confirmed cases with no proven vaccine. Lombe and Chanda take apart how an Ebola outbreak is stopped without one: touch, not air; the 21-day incubation and the 42-day clock; contact tracing, isolation and safe burials cutting more than half the paths; and why war and lost trust in eastern Congo keep it burning. In the briefing: the US chip export bill heads into law about 1 January without Trump's signature; Serbia's student movement wins the presidency on early counts; Lebanon, Sudan-Ethiopia and US forces near Cuba. The working: how an EUV machine prints a chip.
+
+Chapters:
+00:00 Cold open
+00:27 Hello and what's coming
+00:40 The briefing
+04:02 The subject: How You Stop Ebola When There Is No Vaccine
+10:24 The working: How an EUV machine prints a chip
+14:06 Before you go: The night Galileo drew Neptune unawares
+15:28 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep70
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261228_liuwa_pod_ep70.mp3" length="15820345" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep70</guid>
+   <pubDate>Mon, 28 Dec 2026 05:00:00 +0200</pubDate>
+   <itunes:duration>988</itunes:duration>
+   <itunes:episode>70</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 69 · The Lock That Opens to One Secret Key</title>
    <description>On Christmas Eve Debian pulled a backdoor out of anacron, a small housekeeping program that runs with administrator power, after about a year in its trial versions and in Ubuntu 26.10. Lombe and Chanda take apart how hostile code gets into open source by the front door: a fingerprint-locked trapdoor only the planter can open, and why signatures and rebuilds cannot catch it. In the briefing: chatbots drop safe medical advice when the patient argues (Science study); Sudan accuses Ethiopia of a declaration of war through the RSF; Congo's Ebola deaths pass 7,000; the FRA sold only 13,000 of 100,000 tonnes of maize.
 
@@ -29,7 +52,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep69
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261227_liuwa_pod_ep69.mp3" length="14570223" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep69</guid>
-   <pubDate>Sun, 27 Dec 2026 04:56:08 +0200</pubDate>
+   <pubDate>Sun, 27 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>910</itunes:duration>
    <itunes:episode>69</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
@@ -904,7 +927,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep30
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261118_liuwa_pod_ep30.mp3" length="21786725" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261118_liuwa_pod_ep30.mp3" length="21786725" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep30</guid>
    <pubDate>Wed, 18 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1361</itunes:duration>
