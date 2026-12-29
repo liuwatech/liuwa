@@ -14,6 +14,30 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 71 · When May a State Strike First? Havana, Tested</title>
+   <description>On Monday American jets struck a naval shipyard in Havana, and the President said he had seen no direct evidence that Cuba planned an attack. Lombe and Chanda take apart the law of force: the UN Charter's ban, its two exits, and the Caroline test of 1837, written by an American Secretary of State. Then how device fingerprinting picks out a phone, and Sepiso's song 'Nobody's Eating Christmas'.
+
+Chapters:
+00:00 Cold open
+00:29 Hello and what's coming
+00:45 The briefing
+03:08 The subject: When may a state strike first? Havana, tested
+09:20 The working: How device fingerprinting picks out a phone
+13:15 The visit: Sepiso, "Nobody's Eating Christmas"
+18:21 Before you go: Why the odd numbers build squares
+19:39 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep71
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261229_liuwa_pod_ep71.mp3" length="19826903" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep71</guid>
+   <pubDate>Tue, 29 Dec 2026 04:53:51 +0200</pubDate>
+   <itunes:duration>1239</itunes:duration>
+   <itunes:episode>71</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 70 · How You Stop Ebola When There Is No Vaccine</title>
    <description>Congo's Bundibugyo Ebola outbreak has passed 14,000 confirmed cases with no proven vaccine. Lombe and Chanda take apart how an Ebola outbreak is stopped without one: touch, not air; the 21-day incubation and the 42-day clock; contact tracing, isolation and safe burials cutting more than half the paths; and why war and lost trust in eastern Congo keep it burning. In the briefing: the US chip export bill heads into law about 1 January without Trump's signature; Serbia's student movement wins the presidency on early counts; Lebanon, Sudan-Ethiopia and US forces near Cuba. The working: how an EUV machine prints a chip.
 
@@ -900,7 +924,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep31
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261119_liuwa_pod_ep31.mp3" length="22362253" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261119_liuwa_pod_ep31.mp3" length="22362253" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep31</guid>
    <pubDate>Thu, 19 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1397</itunes:duration>
@@ -1410,35 +1434,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Sun, 01 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1024</itunes:duration>
    <itunes:episode>12</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 11 · Who pays for the maize, and the first rise after the long fall</title>
-   <description>Government plans to borrow about K18bn at home (News Diggers, single source) to fund the K19.9bn supplementary budget, about K14.7bn of it for FRA maize farmers; the deep dive: October inflation up to 6.3% (non-food 7.4%), the first rise after a long fall; new mines minister Brenda Tambatamba; copper ~$14,500; Amazon AWS +39% and ~$220bn capex; Node2Shell (Brotli) reported exploited; Ba Mwape's first Kumunda call with this team.
-
-Chapters:
-0:00 Cold open
-0:27 Hello and what's coming up
-1:14 The sky and the board
-2:02 The lead
-3:28 The deep dive: inflation turns up
-6:26 The news round
-7:47 Copper
-8:22 Frontier
-10:29 Kumunda: the farm call with Ba Mwape
-12:39 Money minute
-13:42 Numbers desk
-15:17 Quick round: a word, a date and a fact
-16:20 Watching list and sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep11
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261030_liuwa_pod_ep11.mp3" length="16409268" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep11</guid>
-   <pubDate>Fri, 30 Oct 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>1025</itunes:duration>
-   <itunes:episode>11</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
