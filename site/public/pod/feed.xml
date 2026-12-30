@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 72 · A letter to Weil, and the dictionary nobody has proofread</title>
+   <description>Langlands's 1967 letter to Weil, the bridge Wiles used to reach Fermat, and an anonymous 18-million-line Lean upload that claims the core of the programme: what a checker can settle and what it cannot. Then what a thief gets from a model's code, and what only its weights give, after Google's Christmas break-in.
+
+Chapters:
+0.0 Cold open
+31.0 Hello and what's coming
+41.6 The day in two minutes
+204.7 A letter to Weil, and the dictionary nobody has proofread
+666.2 What a thief gets with a model's code, and what only its weights give
+899.0 Before you go: Why the gorge below Victoria Falls zigzags
+976.2 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep72
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261230_liuwa_pod_ep72.mp3" length="16170608" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep72</guid>
+   <pubDate>Wed, 30 Dec 2026 05:00:00 +0200</pubDate>
+   <itunes:duration>1010</itunes:duration>
+   <itunes:episode>72</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 71 · When May a State Strike First? Havana, Tested</title>
    <description>On Monday American jets struck a naval shipyard in Havana, and the President said he had seen no direct evidence that Cuba planned an attack. Lombe and Chanda take apart the law of force: the UN Charter's ban, its two exits, and the Caroline test of 1837, written by an American Secretary of State. Then how device fingerprinting picks out a phone, and Sepiso's song 'Nobody's Eating Christmas'.
 
@@ -31,7 +54,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep71
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261229_liuwa_pod_ep71.mp3" length="19826903" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep71</guid>
-   <pubDate>Tue, 29 Dec 2026 04:53:51 +0200</pubDate>
+   <pubDate>Tue, 29 Dec 2026 05:00:00 +0200</pubDate>
    <itunes:duration>1239</itunes:duration>
    <itunes:episode>71</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
@@ -897,7 +920,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep32
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261120_liuwa_pod_ep32.mp3" length="20263685" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261120_liuwa_pod_ep32.mp3" length="20263685" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep32</guid>
    <pubDate>Fri, 20 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1266</itunes:duration>
@@ -1405,35 +1428,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Mon, 02 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1039</itunes:duration>
    <itunes:episode>13</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 12 · Covered is not recovered, and the fear that crosses the border</title>
-   <description>About $6.3bn stolen from Binance, the largest crypto theft on record; the FBI blames North Korea's TraderTraitor, and Binance says it has covered (not recovered) about 90%. Deep dive: Congo's Bundibugyo Ebola outbreak at about 5,000 deaths, no vaccine, no case in Zambia, and the cost of fear at Kasumbalesa. Also ERB November fuel prices, Hormuz talks and Brent at $113, copper's first monthly loss since June, OpenAI's smaller round and an Ivanti VPN alert.
-
-Chapters:
-0:00 Cold open
-0:27 Hello and what's coming up
-1:08 The sky and the board
-1:53 The lead
-3:30 The deep dive: Ebola next door
-6:35 The news round
-8:07 The region and the world
-9:36 Copper
-10:16 Frontier
-12:41 Money minute
-13:40 Numbers desk
-15:17 Quick round: a word, a date and a fact
-16:26 Watching list and sign-off
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep12
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261101_liuwa_pod_ep12.mp3" length="16397147" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep12</guid>
-   <pubDate>Sun, 01 Nov 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>1024</itunes:duration>
-   <itunes:episode>12</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
