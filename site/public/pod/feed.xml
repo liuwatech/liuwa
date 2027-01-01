@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 74 · One metal, two prices, and a toll at America's gate</title>
+   <description>From today America charges 15% on refined copper, and New York copper jumped by as much as a fifth on New Year's Eve. The long story tells how a tariff splits one world metal into two prices, why the gap stopped at half the toll, and what reaches Zambia through the London price. The second story explains Strassen's seven multiplications and tensor rank, the ground behind reports of strange new AI mathematics.
+
+Chapters:
+00:00 Cold open
+00:26 Hello and what's coming
+00:38 The day in two minutes
+03:06 One metal, two prices, and a toll at America's gate
+09:40 How Strassen saved one multiplication, over and over
+13:42 Before you go: The little world found by a pencil
+15:00 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep74
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/270101_liuwa_pod_ep74.mp3" length="14973985" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep74</guid>
+   <pubDate>Fri, 01 Jan 2027 04:54:25 +0200</pubDate>
+   <itunes:duration>936</itunes:duration>
+   <itunes:episode>74</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 73 · A Christmas Eve promise, and the border at dawn</title>
    <description>Ethiopia's prime minister promised on Christmas Eve that no attack on Sudan would come from Ethiopian soil; by morning Sudan said it had. The long story takes apart the al-Fashaga border, the RSF and the World Court's line between arming rebels and an armed attack. The second story explains Diffie-Hellman and why a shared lock is weaker, after US agencies named the encryption to replace first.
 
@@ -891,7 +914,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep34
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261122_liuwa_pod_ep34.mp3" length="12041589" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261122_liuwa_pod_ep34.mp3" length="12041589" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep34</guid>
    <pubDate>Sun, 22 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>752</itunes:duration>
@@ -1396,32 +1419,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Tue, 03 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>975</itunes:duration>
    <itunes:episode>15</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 14 · The doubted buyer, the bug pile and the bend in the royalty</title>
-   <description>The first morning of the new shape: the world, taken apart, every morning. Friday's AI-spending sell-off and what a doubted chip buyer does to copper and the kwacha; why AI-found bugs are delaying Postgres 19; Zambia's copper royalty taken apart band by band; and the first step of the week's maths, how a bigger debt can be a smaller ratio.
-
-Chapters:
-0:00 Cold open
-0:37 Hello and what's coming
-1:36 The numbers
-3:17 The lead
-5:26 How it works: Why AI-found bugs are delaying the software we run
-8:39 Where it's going
-12:24 From scratch: The sliding-scale mineral royalty
-15:29 Show your working: A ratio has two moving parts (debt-to-GDP)
-18:25 Where it came from
-20:35 Close
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep14
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261102_liuwa_pod_ep14.mp3" length="20357726" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep14</guid>
-   <pubDate>Mon, 02 Nov 2026 12:00:00 +0200</pubDate>
-   <itunes:duration>1272</itunes:duration>
-   <itunes:episode>14</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
