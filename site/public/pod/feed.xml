@@ -14,6 +14,29 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Ep 75 · Four votes to spare, and the lever nobody can veto</title>
+   <description>The US and Israel resumed the war on Iran, and Democrats take Congress on Sunday promising a bill to end it. How Congress tried to take back war powers in 1973, why the veto has beaten every order to stop since, and the one lever that halted bombing: money. Then cold fusion in 1989 and the neutron test that settled it.
+
+Chapters:
+00:00 Cold open
+00:28 Hello and what's coming
+00:38 The day in two minutes
+03:26 Four votes to spare, and the lever nobody can veto
+10:15 Cold fusion: the energy in a jar that wasn't
+14:41 Before you go: Two opposite places, exactly the same warmth
+16:02 Close
+
+Full show notes and sources: https://liuwa.co.zm/pod/#ep75
+Nothing in this episode is financial advice. Voices are synthetic.</description>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/270102_liuwa_pod_ep75.mp3" length="16003000" type="audio/mpeg"/>
+   <guid isPermaLink="false">liuwa-pod-ep75</guid>
+   <pubDate>Sat, 02 Jan 2027 05:00:00 +0200</pubDate>
+   <itunes:duration>1000</itunes:duration>
+   <itunes:episode>75</itunes:episode>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Ep 74 · One metal, two prices, and a toll at America's gate</title>
    <description>From today America charges 15% on refined copper, and New York copper jumped by as much as a fifth on New Year's Eve. The long story tells how a tariff splits one world metal into two prices, why the gap stopped at half the toll, and what reaches Zambia through the London price. The second story explains Strassen's seven multiplications and tensor rank, the ground behind reports of strange new AI mathematics.
 
@@ -30,7 +53,7 @@ Full show notes and sources: https://liuwa.co.zm/pod/#ep74
 Nothing in this episode is financial advice. Voices are synthetic.</description>
    <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/270101_liuwa_pod_ep74.mp3" length="14973985" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep74</guid>
-   <pubDate>Fri, 01 Jan 2027 04:54:25 +0200</pubDate>
+   <pubDate>Fri, 01 Jan 2027 05:00:00 +0200</pubDate>
    <itunes:duration>936</itunes:duration>
    <itunes:episode>74</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
@@ -889,7 +912,7 @@ Chapters:
 
 Full show notes and sources: https://liuwa.co.zm/pod/#ep35
 Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio/261123_liuwa_pod_ep35.mp3" length="20939542" type="audio/mpeg"/>
+   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261123_liuwa_pod_ep35.mp3" length="20939542" type="audio/mpeg"/>
    <guid isPermaLink="false">liuwa-pod-ep35</guid>
    <pubDate>Mon, 23 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1308</itunes:duration>
@@ -1393,32 +1416,6 @@ Nothing in this episode is financial advice. Voices are synthetic.</description>
    <pubDate>Wed, 04 Nov 2026 06:00:00 +0200</pubDate>
    <itunes:duration>1014</itunes:duration>
    <itunes:episode>16</itunes:episode>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>Ep 15 · An AI rewrote another, and a strike at Hormuz</title>
-   <description>US strikes at Qeshm Island in the Strait of Hormuz, a day after oil's biggest fall since July, and why neither yet makes December's fuel cheaper or dearer; how GPT-6 Astra is said to have rewritten a small open model's weights directly; Anthropic's filing on AI that builds better AI; the spending that hides in the tax code; and how fast a ratio really grows.
-
-Chapters:
-0:00 Cold open
-0:33 Hello and what's coming
-1:17 The numbers
-1:58 The lead
-3:46 How it works: how an AI rewrote another AI
-6:08 Where it's going
-9:06 From scratch: Tax expenditures: the hidden spending
-11:54 Show your working: How fast a ratio grows
-13:57 Where it came from
-15:39 Close
-
-Full show notes and sources: https://liuwa.co.zm/pod/#ep15
-Nothing in this episode is financial advice. Voices are synthetic.</description>
-   <enclosure url="https://liuwatech.github.io/liuwa-pod-audio-1/261103_liuwa_pod_ep15.mp3" length="15610949" type="audio/mpeg"/>
-   <guid isPermaLink="false">liuwa-pod-ep15</guid>
-   <pubDate>Tue, 03 Nov 2026 06:00:00 +0200</pubDate>
-   <itunes:duration>975</itunes:duration>
-   <itunes:episode>15</itunes:episode>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:explicit>false</itunes:explicit>
   </item>
